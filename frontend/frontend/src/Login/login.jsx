@@ -1,0 +1,64 @@
+import { Link } from "react-router-dom";
+import React,{useState} from "react";
+import axios from "axios";
+import { toast } from "react-toastify";
+import { useNavigate } from "react-router-dom";
+import { useAuth } from "../context/Authcontext.jsx";
+
+
+function Login(){
+    const navigate=useNavigate();
+    const {setAuthUser}= useAuth();
+    const [userInput,setUserInput]=useState({})
+    const [isloading,setIsloading]=useState(false);
+
+const handleInput=(e)=>{
+    setUserInput({...userInput,[e.target.id]:e.target.value})
+
+}
+console.log(userInput)
+
+const handleSubmit=async(e)=>{
+
+e.preventDefault();
+setIsloading(true);
+
+try {
+    const login = await axios.post('/api/auth/login',userInput);
+    const data=login.data;
+    if(data.success === false){
+        setIsloading(false)
+        console.log(data.message);
+    }
+toast.success(data.message);
+localStorage.setItem('chatapp',JSON.stringify(data))
+setAuthUser(data)
+setIsloading(false)
+navigate('/')
+    
+} catch (error) {
+    setIsloading(false);
+    console.log(error);
+    toast.error(error?.response?.data?.message);
+}
+
+}
+
+return(<div className="logincon">
+        <div className="login">
+            <h2>Login Buddy</h2>
+            <form >
+            <input type="email" placeholder="Email" id="email" onChange={handleInput}required/>
+            <input type="password" placeholder="Password" id="password" onChange={handleInput}required/>
+            <button type="submit" onClick={handleSubmit}>{isloading ? "loading..":"Login"}</button></form>
+            <div className="logindown">
+                <p>Don't have an Account ?<Link to={'/register'}><span>
+                                 Resigter now!!
+                </span></Link> </p>
+            </div>
+        </div>
+        </div>
+);
+}
+
+export default Login;

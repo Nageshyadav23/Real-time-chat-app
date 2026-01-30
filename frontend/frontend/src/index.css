@@ -1,0 +1,313 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.body{
+
+  /* linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)), */
+  background-image: url("../public/bg.jpeg");
+  opacity: 1;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  width: 100vw;
+  height: 100vh;
+}
+.logincon{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+justify-content: center;
+align-items: baseline;}
+
+.login,.login form{
+  backdrop-filter: blur(5px);
+  color:white;
+  width: 30vw;
+  min-height: 30vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  gap: 20px;
+  z-index: 2;
+ align-self: center;
+ 
+}
+.login h2{font-size: 2.5em;
+  font-weight: bold;
+}
+.login form input{
+  width: 18vw;
+  padding: 5px 10px;
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+}
+.login form button{background-color: black;
+padding:5px 20px;
+color: white;
+border-radius: 10px;
+transition: backgroundColor 1s ease;}
+
+.login form button:hover{background-color: rgb(235, 10, 10);
+font-weight: bold;}
+.logindown{margin: 0;
+padding-bottom: 15px;}
+.logindown p{font-size: small;}
+.logindown p a{font-size:larger;
+  text-decoration: underline;
+color: black;}
+.gender{display: flex;
+gap: 30px;}
+.gender label input{
+  width: 30px;
+ }
+
+ .home{width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+ }
+ .hsidebar{
+  width: 30vw;
+  height: 90vh;
+  background-color: tomato;
+  border-radius: 10px;
+  padding-bottom: 10px;
+ 
+  
+
+ }
+ .hmsgcon,.msgcon{
+  width: 50vw;
+  height: 90vh;
+  background-color: bisque;
+  border-radius: 10px;
+  position: relative;
+ }
+ .search{
+  display: flex;
+
+ }
+.search form {
+  display: flex;
+  background-color: aliceblue;
+  width: 25vw;
+  padding: 5px 2px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  margin-top: 10px;
+  margin-left: 1vw;
+}
+.search form input{
+  width: 20vw;
+  height: 30px;
+  background-color: aliceblue;
+  color: black;
+  
+}
+textarea:focus, input:focus{
+  outline: none;
+}
+.search form button{
+  background-color: aqua;
+  width: 40px;
+  height: 30px;
+  padding: 2px;
+  border-radius: 60px;
+}
+.userlist{
+  width: 30vw;
+  height: 65vh;
+  overflow-y: scroll;
+}
+.pp{
+  width: 40px;
+  height: 40px;
+  margin-top: 10px;
+  border: 2px solid white;
+  border-radius: 60px;
+  
+}
+.avatar{
+  width:26vw ;
+  height: 60px;
+  background-color:  bisque;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  gap: 7px;
+  border-radius: 10px;
+  margin :10px auto;
+  cursor: pointer;
+transition: backgroundColor 0.5s ease ;
+}
+.avatar:hover{
+  background-color: #f0f0f0;
+}
+.name{
+  font-size: 1.2em;
+  font-family: cursive;
+ 
+  width: 200px;
+  height:40px ;
+
+  padding: 5px
+}
+.count,.nocount{
+  width: 30px;
+  background-color:rgb(10, 185, 10);
+  color: #f0f0f0;
+  height: 30px;
+  border-radius: 60px;
+}
+.nocount{
+  background-color: bisque;
+  color: bisque;
+}
+
+.single{
+  width: 26vw;
+  height: 28vh;
+  background-color: black;
+  border-radius: 10px;
+  margin: 10px auto;
+  color: tomato;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+  gap: 5px;
+}
+.single h1{
+  font-size: 2em;
+ 
+  font-weight: bold;
+}
+.single h2{
+font-size: 1.2;
+
+
+}
+.goback{
+  width: 40px;
+  height: 40px;
+  background-color: beige;
+  display: flex;justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  border: 2px solid white;
+  margin-top: 10px;
+  margin-left: 20px;
+  transition: backgroundColor 0.5s ease ;
+  cursor: pointer;
+  
+}
+.goback:hover{
+  background-color: white;
+}
+.beforemsg{
+  width: 80%;
+  height: 80%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+color: bisque;
+padding: 30px;
+background-color: black;
+border-radius: 10px 90px;
+position:absolute;
+top: 50px;
+left: 60px;
+
+}
+.beforemsg h1{
+font-size: 2em;
+font-weight: bolder;
+}
+.beforemsg h1 p,.beforemsg p{
+  color: tomato;
+}
+.beforemsg p{
+  font-size: 1.2em;
+  font-family: cursive;
+}
+.msghead{
+  
+  width: 100%;
+  height: 60px;
+  background-color: aquamarine;
+  border-radius: 10px;
+  padding:0px 20px;
+  gap: 20px;
+  color: black;
+  display: flex;
+  align-items: center;
+  position: absolute;
+}
+.msgbody{
+  width: 100%;
+  height: 69vh;
+  /* background-color: white; */
+  position: absolute;
+  top: 60px;
+  border-radius: 10px;
+  overflow-y: scroll;
+}
+
+.msghead h1{font-size: 1.3em;
+font-family: sans-serif;}
+
+/* .sender{
+  max-width: 20vw;
+  min-height: 30px;
+  background-color: tomato;
+  color: black;
+  border-radius: 10px;
+position: relative;
+align-content: end; */
+  
+  .box1{
+    background-color:black;
+ 
+  }
+  .box2{
+    background-color:tomato;
+    color: black;
+  
+  }
+.send{
+  width: 90%;
+  height: 40px;
+  padding: 5px 10px;
+  background-color:black;
+  position: absolute;
+  bottom: 10px;
+  left: 30px;
+  border-radius: 20px;
+}
+
+.send form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.send form input{
+  width:90% ;
+  height: 30px;
+  background-color: #f0f0f0;
+  padding: 0px 5px;
+  color: black;
+
+}
